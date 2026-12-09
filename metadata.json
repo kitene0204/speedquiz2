@@ -1,0 +1,6 @@
+{
+  "name": "누구일까? 키워드 스피드 퀴즈",
+  "description": "참가자가 입력한 3~5개의 나만의 키워드로 주인공을 맞추는 Google Apps Script 연동 스피드 퀴즈 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
